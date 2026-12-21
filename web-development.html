@@ -1,0 +1,204 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Development | Androw</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101c2c;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00d4ff;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.back {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #00d4ff;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px 55px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00d4ff;
+}
+
+.hero p {
+    color: #b8c7d9;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 35px 8%;
+}
+
+.card {
+    background: #1c3048;
+    padding: 35px 25px;
+    border: 1px solid #29435e;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00d4ff;
+    box-shadow: 0 10px 30px rgba(0,212,255,0.12);
+}
+
+.card h2 {
+    color: #00d4ff;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c2ccda;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact a {
+    display: inline-block;
+    background: #00d4ff;
+    color: #101c2c;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8294a9;
+    border-top: 1px solid #29435e;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ANDROW.</div>
+    <a href="index.html" class="back">← Back Home</a>
+</header>
+
+<section class="hero">
+    <h1>Web <span>Development</span></h1>
+    <p>
+        We create modern, responsive and professional
+        websites that help businesses grow and build
+        a strong online presence.
+    </p>
+</section>
+
+<section class="services">
+
+    <div class="card">
+        <h2>E-Commerce Stores</h2>
+        <p>
+            Professional online stores designed to showcase
+            products and help businesses sell online.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Restaurant Websites</h2>
+        <p>
+            Modern websites for restaurants with organized
+            menus, food categories and contact information.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Cafe Digital Menus</h2>
+        <p>
+            Beautiful digital menus for cafes, making it
+            easy for customers to explore food and drinks.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Business Websites</h2>
+        <p>
+            Professional websites that introduce your
+            business and present your services online.
+        </p>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Have a Project in Mind?</h2>
+    <a href="index.html#contact">Contact Me</a>
+</section>
+
+<footer>
+    © 2026 ANDROW. All Rights Reserved.
+</footer>
+
+</body>
+</html>
